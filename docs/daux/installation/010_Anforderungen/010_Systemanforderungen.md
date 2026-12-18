@@ -19,6 +19,7 @@ title: Systemanforderungen
         * 7.3.x
         * 7.4.x
         * 7.5.x
+        * 7.6.x
 * Templaterenderer und Themes
     * Smarty-Templates
       * admin

@@ -298,6 +298,10 @@ class d3_navigation_modcfgupdate extends d3_navigation_modcfgupdate_parent
 
         $sMetaModuleId = d3_cfg_mod::get('d3modcfg_lib')->getMetaModuleId($sModCfgId);
 
+        if (!$sMetaModuleId) {
+            return false;
+        }
+
         /** @var Module $oModule */
         $oModule = oxNew(Module::class);
         $oModule->load($sMetaModuleId);
